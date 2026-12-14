@@ -1,23 +1,25 @@
-<a href="https://erickkoech.com"><img src="https://erickkoech.com/og/default.png" alt="Erick Koech, Embedded Systems Engineer" width="100%"></a>
+<a href="https://erickkoech.com"><img src="https://erickkoech.com/og/default.png?v=2" alt="Erick Koech, Senior Systems Engineer. Your idea, engineered into a useful, efficient product." width="100%"></a>
 
 ### Erick Koech
 
-Embedded systems engineer based in Nairobi. I work across firmware, embedded user interfaces, CAN/automotive systems, connected devices, PCB design and mechanical design.
+Senior systems engineer based in Nairobi. I turn ideas into working products: the electronics, firmware, enclosure, software and app, for personal projects and for products to sell. A sketch on paper or just a thought is enough to start.
 
-**[erickkoech.com](https://erickkoech.com)** · [Case studies](https://erickkoech.com/work) · [Capabilities](https://erickkoech.com/capabilities) · [Notes](https://erickkoech.com/notes) · [Book a call](https://cal.com/erick-koech)
+Products in use in Kenya, Rwanda, the UAE and Europe · CE certification experience
 
-#### Selected projects
+**[erickkoech.com](https://erickkoech.com)** · [Work](https://erickkoech.com/work) · [Services](https://erickkoech.com/services) · [Capabilities](https://erickkoech.com/capabilities) · [Notes](https://erickkoech.com/notes) · [Share your idea](https://erickkoech.com/contact)
 
-| Project | Summary |
+#### Things I have built
+
+| Project | What it is |
 |---|---|
-| [Motorsport dashboard platform](https://erickkoech.com/work/motorsport-dashboard-platform) | Dashboard designer and Zephyr/LVGL display firmware; layouts ship as a data manifest. 12 → 40 fps after a GPU rendering fix. |
-| [ParcelPoint](https://erickkoech.com/work/parcelpoint) | Smart parcel lockers: Qt 6 kiosks and a Go backend, with four-step transactions and offline operation. |
-| [Aquagate and SQMeter](https://erickkoech.com/work/aquagate-sqmeter) | LTE valve and power control extended into prepaid metering; five pilot units in Rwanda. |
-| [Security Multi-Tool](https://erickkoech.com/work/round-amoled-wearable) | Modular NFC, Sub-GHz, infrared, Wi-Fi and BLE research device on STM32U5 and ESP32-C5. |
-| [Touch Dash](https://erickkoech.com/work/touch-race-dash) | In-car dashboard application for Android, Linux and RK3568, deployed in the UAE. |
-| [Filling line control](https://erickkoech.com/work/industrial-filling-line) | Distributed CAN control for a seven-station industrial filling line. |
-| [SQOasis](https://erickkoech.com/work/sqoasis) | Multi-node sensor network on custom KiCad boards: one STM32 bridge routing CAN, nRF24, Wi-Fi and RS485 to a Qt HMI on a CM4. |
-| [Industrial CAD](https://erickkoech.com/work/industrial-cad) | Fabrication-ready machine and sheet-metal design. |
+| [Motorsport dashboard platform](https://erickkoech.com/work/motorsport-dashboard-platform) | Race-car dashboards you design on a computer and change without touching the code. |
+| [Touch Dash](https://erickkoech.com/work/touch-race-dash) | A touchscreen car dashboard that drivers can rearrange and restyle themselves. |
+| [Aquagate and SQMeter](https://erickkoech.com/work/aquagate-sqmeter) | Water valves and power switched from a phone, grown into prepaid meters for water and electricity. |
+| [ParcelPoint](https://erickkoech.com/work/parcelpoint) | Smart lockers where you drop off or collect a parcel in under 30 seconds, even offline. |
+| [Security Multi-Tool](https://erickkoech.com/work/round-amoled-wearable) | A pocket device with a round screen for testing NFC, radio, infrared, Wi-Fi and Bluetooth security. |
+| [Filling line control](https://erickkoech.com/work/industrial-filling-line) | A seven-station factory line that fills kegs and recovers from faults on its own. |
+| [SQOasis](https://erickkoech.com/work/sqoasis) | Sensors and switches spread around a site, all controlled from one touchscreen. |
+| [Industrial CAD](https://erickkoech.com/work/industrial-cad) | Machines and metal housings, designed so a workshop can cut and build them. |
 
 #### Technologies
 
@@ -27,4 +29,4 @@ Zephyr · STM32 · ESP32 · LVGL · Qt/QML · CAN/DBC · LTE/MQTT · MCUboot · 
 
 [Three designs to get firmware updates that never brick a watch](https://erickkoech.com/notes/reliable-ota-over-a-uart-bridge)
 
-Available for freelance and contract work: [erickkoech.com/contact](https://erickkoech.com/contact)
+Have an idea? Tell me about it at [erickkoech.com/contact](https://erickkoech.com/contact). I reply within one working day.
